@@ -171,20 +171,14 @@ public class FoxyClauss implements ProblemSolver {
 ## 🤝 Let's Connect
 
 <div align="center">
-  <a href="https://linkedin.com/in/foxyclauss">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="https://t.me/foxyclauss">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
-  <a href="mailto:foxyclauss@proton.me">
+  <a href="mailto:medvidarsen25@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/FoxyClauss">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://stackoverflow.com/users/foxyclauss">
-    <img src="https://img.shields.io/badge/StackOverflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="StackOverflow" />
   </a>
 </div>
 
@@ -213,58 +207,3 @@ public class FoxyClauss implements ProblemSolver {
 </div>
 
 ---
-
-<details>
-<summary><b>🔧 How to create your own Java Developer Profile README</b></summary>
-
-### 1. Repository Setup
-```bash
-# Create repo with EXACTLY your username
-gh repo create FoxyClauss/FoxyClauss --public --description "🚀 Java Developer | Backend Engineer"
-```
-
-### 2. Enable Profile README
-- Go to repo **Settings** → **General** → **Features** → ✅ **Wikis** (optional)
-- The `README.md` in root of `username/username` repo auto-renders on profile
-
-### 3. Customize This Template
-| Placeholder | Replace With |
-|-------------|--------------|
-| `FoxyClauss` | Your GitHub username |
-| Project links | Your actual repo URLs |
-| Social links | Your LinkedIn, Telegram, Email |
-| Skills | Your actual proficiency levels |
-| Goals | Your 2025 objectives |
-
-### 4. Recommended GitHub Settings
-- **Profile** → ✅ Show private contributions on profile
-- **Profile** → ✅ Include private contributions in contribution graph
-- **Profile** → Customize pins → Select 6 best repos
-
-### 5. Auto-Update Stats (Optional)
-Create `.github/workflows/update-readme.yml`:
-```yaml
-name: Update README Stats
-on:
-  schedule:
-    - cron: '0 3 * * *'  # Daily at 3 AM UTC
-  workflow_dispatch:
-jobs:
-  update:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Update GitHub Stats
-        uses: anmol098/waka-readme-stats@master
-        with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-```
-
-### 6. Pro Tips for Java Devs
-- Add **WakaTime** for coding time stats
-- Use **Shields.io** for custom badges (Java version, Spring Boot version)
-- Pin **architectural decision records (ADRs)** in repos
-- Show **test coverage** badges (JaCoCo + Codecov/SonarCloud)
-- Link **Javadoc** / **API docs** via GitHub Pages
-
-</details>
