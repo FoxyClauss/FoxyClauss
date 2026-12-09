@@ -18,7 +18,7 @@
 
 ```java
 /**
- * Senior Java Developer passionate about building
+ * Junior Java Developer passionate about building
  * high-performance, scalable backend systems.
  */
 @Developer
