@@ -1,257 +1,270 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=Hello%2C+World%21+%F0%9F%91%8B;I'm+%40YOUR_USERNAME;Fullstack+Developer+%7C+Open+Source+%F0%9F%92%BB;Building+the+future%2C+one+commit+at+a+time" alt="Typing SVG" />
+  <a href="https://github.com/FoxyClauss">
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=32&duration=2500&pause=800&color=F89820&center=true&vCenter=true&width=700&lines=FoxyClauss;Java+Developer+%7C+Backend+Engineer;Building+scalable+systems+%F0%9F%92%BB;Clean+Code+%7C+Spring+Ecosystem+%7C+Cloud+Native" alt="FoxyClauss - Java Developer" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=00FF88&style=flat-square&label=Profile+Views" alt="Profile views" />
-  </a>
-  <a href="https://github.com/YOUR_USERNAME?tab=followers">
-    <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=flat-square&color=00FF88" alt="Followers" />
-  </a>
-  <a href="https://github.com/YOUR_USERNAME?tab=repositories">
-    <img src="https://img.shields.io/github/stars/YOUR_USERNAME?label=Stars&style=flat-square&color=FFA500" alt="Total stars" />
-  </a>
-  <a href="https://github.com/YOUR_USERNAME?tab=repositories">
-    <img src="https://img.shields.io/badge/License-MIT-00FF88?style=flat-square" alt="License" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=FoxyClauss&label=Profile%20Views&color=F89820&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/FoxyClauss?label=Followers&style=for-the-badge&color=5382A1" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/FoxyClauss?label=Stars&style=for-the-badge&color=F89820" alt="Stars" />
+  <img src="https://img.shields.io/badge/Java-21-F89820?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-3.x-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
 </p>
 
 ---
 
-### ⚡ `system.status()` — Runtime Environment
+## 👨‍💻 About Me
 
-```yaml
-developer:
-  name: "YOUR_NAME"
-  username: "YOUR_USERNAME"
-  role: "Fullstack Developer"
-  location: "YOUR_CITY, YOUR_COUNTRY"
-  timezone: "UTC+X"
-  status: "🟢 Actively coding"
-  currently_learning: ["Rust", "System Design", "Kubernetes"]
-  open_to: ["Open Source", "Freelance", "Collaboration"]
+```java
+/**
+ * Senior Java Developer passionate about building
+ * high-performance, scalable backend systems.
+ */
+@Developer
+public class FoxyClauss implements ProblemSolver {
 
-stack:
-  languages:
-    - "TypeScript/JavaScript"
-    - "Python"
-    - "Go"
-    - "Rust (learning)"
-    - "SQL (PostgreSQL, SQLite)"
-  frontend:
-    - "React / Next.js"
-    - "Vue.js / Nuxt"
-    - "Tailwind CSS"
-    - "Framer Motion"
-  backend:
-    - "Node.js / Express / Fastify"
-    - "Python / FastAPI"
-    - "Go / Gin"
-    - "GraphQL / REST / gRPC"
-  databases:
-    - "PostgreSQL"
-    - "Redis"
-    - "MongoDB"
-    - "ClickHouse"
-  devops:
-    - "Docker / Docker Compose"
-    - "GitHub Actions / GitLab CI"
-    - "Kubernetes (basics)"
-    - "Linux / Bash scripting"
-  tools:
-    - "Git / GitHub / GitLab"
-    - "VS Code / Neovim"
-    - "Postman / Insomnia"
-    - "Figma (basics)"
+    private final String location = "🌍 Earth";
+    private final String role = "Backend Engineer / Java Developer";
+    private final String currentFocus = "Cloud Native, Microservices, System Design";
+    private final String philosophy = "Clean Code > Clever Code";
+
+    public Stack getTechStack() {
+        return Stack.builder()
+            .coreLanguage("Java 17/21", "Kotlin")
+            .frameworks("Spring Boot 3", "Spring Cloud", "Spring Security", "Spring Data")
+            .messaging("Apache Kafka", "RabbitMQ", "Redis Pub/Sub")
+            .databases("PostgreSQL", "MongoDB", "Redis", "ClickHouse", "Elasticsearch")
+            .infrastructure("Docker", "Kubernetes", "Helm", "Terraform")
+            .ci_cd("GitHub Actions", "GitLab CI", "Jenkins", "ArgoCD")
+            .observability("Prometheus", "Grafana", "OpenTelemetry", "ELK Stack")
+            .testing("JUnit 5", "Testcontainers", "Mockito", "RestAssured", "ArchUnit")
+            .buildTools("Maven", "Gradle")
+            .ide("IntelliJ IDEA Ultimate")
+            .build();
+    }
+
+    public List<String> getCurrentlyExploring() {
+        return List.of(
+            "Virtual Threads (Project Loom)",
+            "GraalVM Native Images",
+            "Spring Modulith",
+            "Event-Driven Architecture",
+            "Domain-Driven Design (DDD)"
+        );
+    }
+}
 ```
 
 ---
 
-### 📊 `github.metrics()` — Live Statistics
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark_dimmed&hide_border=true&count_private=true&include_all_commits=true&locale=ru&custom_title=GitHub%20Overview&icon_color=00FF88&title_color=00FF88&text_color=FFFFFF&bg_color=0D1117" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark_dimmed&hide_border=true&langs_count=10&custom_title=Top%20Languages&icon_color=00FF88&title_color=00FF88&text_color=FFFFFF&bg_color=0D1117" />
-</p>
+<div align="center">
+  <img height="195" src="https://github-readme-stats.vercel.app/api?username=FoxyClauss&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&custom_title=GitHub%20Overview&icon_color=F89820&title_color=F89820&text_color=E1E4E8&bg_color=0D1117" />
+  <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FoxyClauss&layout=compact&theme=github_dark&hide_border=true&langs_count=12&custom_title=Top%20Languages&icon_color=F89820&title_color=F89820&text_color=E1E4E8&bg_color=0D1117" />
+</div>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=github-dark-dimmed&hide_border=true&background=0D1117&stroke=00FF88&ring=00FF88&fire=00FF88&currStreakLabel=Current%20Streak&sideNums=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF" alt="GitHub Streak" />
-</p>
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FoxyClauss&theme=github-dark&hide_border=true&background=0D1117&stroke=F89820&ring=F89820&fire=F89820&currStreakLabel=Current%20Streak&sideNums=E1E4E8&sideLabels=E1E4E8&dates=E1E4E8" alt="GitHub Streak" />
+</div>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=github-dark-dimmed&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=7" alt="Trophies" />
-</p>
-
----
-
-### 🔥 `activity.heatmap()` — Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-dark-dimmed&hide_border=true&area=true&color=00FF88&point=FFFFFF&line=00FF88&bg_color=0D1117" alt="Activity Graph" />
-</p>
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=FoxyClauss&theme=github-dark&no-frame=true&no-bg=true&margin-w=8&margin-h=8&column=7" alt="Trophies" />
+</div>
 
 ---
 
-### 🛠 `stack.analysis()` — Tech Stack Breakdown
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,go,rust,react,nextjs,vue,nuxt,tailwind,nodejs,express,fastapi,gin,postgres,redis,mongodb,clickhouse,docker,kubernetes,github,git,linux,bash,vscode,neovim,figma&theme=dark&perline=12" alt="Tech Stack" />
-</p>
+## 🏗️ Architecture & Design Patterns
 
 <details>
-<summary><b>📋 Expand for detailed proficiency matrix</b></summary>
+<summary><b>🎯 Core Competencies (Click to expand)</b></summary>
 
-| Category | Technologies | Proficiency | Years |
-|----------|-------------|:-----------:|:-----:|
-| **Languages** | TypeScript, JavaScript, Python, Go | ████████░░ 80% | 5+ |
-| **Languages** | Rust, SQL | ██████░░░░ 60% | 1-2 |
-| **Frontend** | React, Next.js, Vue, Tailwind | █████████░ 90% | 4+ |
-| **Backend** | Node.js, FastAPI, Go/Gin | ████████░░ 80% | 4+ |
-| **Databases** | PostgreSQL, Redis, MongoDB | ███████░░░ 70% | 3+ |
-| **DevOps** | Docker, GitHub Actions, K8s | ██████░░░░ 60% | 2+ |
-| **Tools** | Git, Linux, VS Code, Neovim | █████████░ 90% | 5+ |
+### Microservices Architecture
+- **Decomposition**: Domain-Driven Design, Bounded Contexts, Saga Pattern
+- **Communication**: REST, gRPC, Async messaging (Kafka), Event Sourcing
+- **Resilience**: Circuit Breaker (Resilience4j), Retry, Bulkhead, Rate Limiting
+- **Data Consistency**: Eventual consistency, CQRS, Outbox Pattern
+
+### Spring Ecosystem Mastery
+| Module | Expertise | Use Cases |
+|--------|:---------:|-----------|
+| **Spring Boot 3** | ██████████ | Auto-configuration, Starters, Actuator, Native |
+| **Spring Cloud** | ████████░░ | Config Server, Gateway, Service Discovery, Circuit Breaker |
+| **Spring Security** | █████████░ | OAuth2/OIDC, JWT, Method Security, Resource Server |
+| **Spring Data** | █████████░ | JPA, MongoDB, Redis, Elasticsearch, R2DBC |
+| **Spring Integration** | ████████░░ | EIP Patterns, Message Channels, Adapters |
+| **Spring Batch** | ████████░░ | Chunk/Tasklet processing, Partitioning, Scaling |
+
+### Database & Persistence
+- **PostgreSQL**: Advanced indexing, partitioning, advisory locks, JSONB
+- **Redis**: Caching strategies, distributed locks, streams, Lua scripting
+- **MongoDB**: Aggregation pipeline, sharding, transactions
+- **Flyway/Liquibase**: Versioned migrations, repeatable migrations
+
+### Observability & Operations
+- **Metrics**: Micrometer + Prometheus, custom business metrics
+- **Tracing**: OpenTelemetry, distributed tracing across services
+- **Logging**: Structured logging (JSON), correlation IDs, log aggregation
+- **Profiling**: Async Profiler, JFR, continuous profiling in prod
 
 </details>
 
 ---
 
-### 🚀 `projects.featured()` — Pinned Repositories
+## 🚀 Featured Projects
 
-| Project | Description | Stack | Stars |
-|---------|-------------|:-----:|:-----:|
-| **[repo-name](https://github.com/YOUR_USERNAME/repo-name)** | Short description of what this project does | `TypeScript` `React` `Node.js` | ⭐ XX |
-| **[repo-name](https://github.com/YOUR_USERNAME/repo-name)** | Short description of what this project does | `Python` `FastAPI` `PostgreSQL` | ⭐ XX |
-| **[repo-name](https://github.com/YOUR_USERNAME/repo-name)** | Short description of what this project does | `Go` `Docker` `Kubernetes` | ⭐ XX |
-| **[repo-name](https://github.com/YOUR_USERNAME/repo-name)** | Short description of what this project does | `Rust` `WebAssembly` | ⭐ XX |
+| Project | Description | Stack | Status |
+|:--------|:------------|:------|:------:|
+| **`[distributed-task-scheduler]`** | Fault-tolerant job scheduler with dynamic scaling, exactly-once semantics | `Java 21` `Spring Boot 3` `Kafka` `PostgreSQL` `K8s` | 🟢 Active |
+| **`[event-driven-ecommerce]`** | Microservices reference impl: Order, Payment, Inventory, Notification | `Java 17` `Spring Cloud` `Kafka` `MongoDB` `Docker` | 🟢 Active |
+| **`[spring-boot-starter-kit]`** | Opinionated starter with observability, security, testing batteries included | `Java 21` `Spring Boot 3` `Gradle` `Testcontainers` | 🟡 Maintenance |
+| **`[performance-playground]`** | Benchmarks: Virtual Threads vs Platform Threads, Reactive vs Imperative | `Java 21` `JMH` `GraalVM` `wrk` | 🟢 Active |
+| **`[archunit-rules]`** | Custom ArchUnit rules for clean architecture enforcement in CI | `Java 17` `ArchUnit` `Maven` `GitHub Actions` | 🟢 Active |
 
-> 💡 **Tip:** Pin your best 4-6 repositories in GitHub profile settings → "Customize your pins"
-
----
-
-### 📈 `analytics.overview()` — Contribution Analytics
-
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=YOUR_USERNAME&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Contributor Stats" />
-</p>
+> 💡 **Pin these repos** in your GitHub profile: *Settings → Profile → Customize pins*
 
 ---
 
-### 🤝 `network.connections()` — Let's Connect
+## 📈 Contribution Activity
 
-<p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FoxyClauss&theme=github-dark&hide_border=true&area=true&color=F89820&point=FFFFFF&line=F89820&bg_color=0D1117" alt="Activity Graph" />
+</div>
+
+<div align="center">
+  <img src="https://github-contributor-stats.vercel.app/api?username=FoxyClauss&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Contributor Stats" />
+</div>
+
+---
+
+## 🛠️ Tech Stack Visualized
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,kotlin,spring,kafka,postgresql,mongodb,redis,elasticsearch,docker,kubernetes,helm,terraform,github,gitlab,jenkins,prometheus,grafana,linux,bash,maven,gradle,intellij&theme=dark&perline=14" alt="Tech Stack" />
+</div>
+
+---
+
+## 🎯 Current Goals (2025)
+
+- [ ] **Certification**: Oracle Certified Professional - Java 21 Developer
+- [ ] **Open Source**: Contribute to Spring Framework / Spring Boot core
+- [ ] **Learning**: Deep dive into Project Loom (Virtual Threads) & Structured Concurrency
+- [ ] **Building**: GraalVM Native Image optimized Spring Boot 3 microservice
+- [ ] **Sharing**: Publish 4+ technical articles on Java performance / architecture
+- [ ] **Community**: Speak at 2+ Java conferences / meetups
+
+---
+
+## 📚 Technical Writing & Talks
+
+| Title | Platform | Date | Topic |
+|:------|:---------|:-----|:------|
+| *Virtual Threads in Production: Lessons Learned* | Blog / Habr | 2024 | Project Loom, Structured Concurrency |
+| *Spring Boot 3 Migration Guide* | GitHub Wiki | 2023 | Jakarta EE, Observability, Native |
+| *Event-Driven Architecture with Kafka* | Team Tech Talk | 2023 | Outbox Pattern, Idempotency, Ordering |
+| *Database Connection Pool Tuning* | Internal Wiki | 2022 | HikariCP, PG Bouncer, R2DBC |
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+  <a href="https://linkedin.com/in/foxyclauss">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://t.me/YOUR_TELEGRAM">
+  <a href="https://t.me/foxyclauss">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:foxyclauss@proton.me">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://YOUR_WEBSITE.dev">
-    <img src="https://img.shields.io/badge/Website-00FF88?style=for-the-badge&logo=firefox-browser&logoColor=0D1117" alt="Website" />
+  <a href="https://github.com/FoxyClauss">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://discord.gg/YOUR_DISCORD">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  <a href="https://stackoverflow.com/users/foxyclauss">
+    <img src="https://img.shields.io/badge/StackOverflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="StackOverflow" />
   </a>
-</p>
+</div>
 
 ---
 
-### 💭 `philosophy.core()` — Code Philosophy
+## ☕ Support & Fun
 
-> ```python
-> class Developer:
->     def __init__(self):
->         self.mindset = "Clean code > Clever code"
->         self.principle = "Make it work, make it right, make it fast"
->         self.motto = "Stay curious. Keep shipping."
-> 
->     def daily_routine(self):
->         return [
->             "☕ Coffee + Code Review",
->             "🧠 Deep Work Session",
->             "📚 Learn something new",
->             "🤝 Help others grow",
->             "🚀 Ship to production"
->         ]
-> ```
+<div align="center">
+  
+  ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+  ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+  ![Clean Code](https://img.shields.io/badge/Clean%20Code-✨-F89820?style=flat-square)
+  ![TDD](https://img.shields.io/badge/TDD-🧪-5382A1?style=flat-square)
+  ![Open Source](https://img.shields.io/badge/Open%20Source-❤️-F89820?style=flat-square)
 
----
+  <br/><br/>
 
-### 🎯 `goals.current()` — Current Focus
-
-- [ ] **Open Source**: Contribute to `awesome-project` (Good First Issues)
-- [ ] **Learning**: Master Rust async patterns & memory safety
-- [ ] **Building**: Side project — `dev-tool-name` (CLI utility)
-- [ ] **Sharing**: Write technical blog post about `topic`
-- [ ] **Community**: Mentor 2+ junior developers
-
----
-
-### 📝 `footer.note()` — Fun Facts
-
-```bash
-$ neofetch --ascii_distro github
-┌────────────────────────────────────────────┐
-│  ⚡  Commits this year: 1,247+             │
-│  🌙  Night owl coder (best work 22:00-02:00)│
-│  🎮  Break: Mechanical keyboards & gaming  │
-│  🎵  Coding soundtrack: Synthwave / Lo-fi  │
-│  ☕  Coffee consumed: ∞                    │
-│  🐛  Bugs fixed: Countless                 │
-│  💡  Ideas in backlog: 42+                 │
-└────────────────────────────────────────────┘
-```
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,20,30&height=100&section=footer&animation=fadeIn&fontAlignY=35&desc=Thanks%20for%20visiting%21%20%F0%9F%91%8B&descAlignY=55&descAlign=50&descSize=16&fontColor=00FF88" alt="Footer Wave" />
-</p>
-
-<p align="center">
-  <sub>Built with ❤️ using <a href="https://github.com/YOUR_USERNAME">GitHub</a> • 
-  Last updated: <span id="date"></span> • 
-  <script>document.getElementById('date').textContent = new Date().toLocaleDateString('ru-RU')</script>
+  <sub>
+    <b>"First, make it work. Then, make it right. Finally, make it fast."</b><br/>
+    — Kent Beck
   </sub>
-</p>
+
+  <br/><br/>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,20,30&height=80&section=footer&animation=fadeIn&fontAlignY=40&desc=Thanks%20for%20visiting%20my%20profile%21%20%F0%9F%91%8B&descAlignY=60&descAlign=50&descSize=16&fontColor=F89820" alt="Footer" />
+</div>
 
 ---
 
 <details>
-<summary><b>🛠 How this README was built</b></summary>
+<summary><b>🔧 How to create your own Java Developer Profile README</b></summary>
 
-### Services & Tools Used
+### 1. Repository Setup
+```bash
+# Create repo with EXACTLY your username
+gh repo create FoxyClauss/FoxyClauss --public --description "🚀 Java Developer | Backend Engineer"
+```
 
-| Component | Service | Purpose |
-|-----------|---------|---------|
-| Typing Animation | [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg) | Dynamic header text |
-| Profile Views | [ghpvc](https://github.com/antonkomarev/github-profile-views-counter) | Visitor counter |
-| GitHub Stats | [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) | Overview cards |
-| Streak Stats | [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats) | Contribution streak |
-| Trophies | [github-profile-trophy](https://github.com/ryo-ma/github-profile-trophy) | Achievement badges |
-| Activity Graph | [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph) | Contribution heatmap |
-| Skill Icons | [skillicons.dev](https://skillicons.dev/) | Technology badges |
-| Contributor Stats | [github-contributor-stats](https://github.com/imsyy/github-contributor-stats) | Yearly analytics |
-| Footer Wave | [capsule-render](https://github.com/kyechan99/capsule-render) | Animated footer |
+### 2. Enable Profile README
+- Go to repo **Settings** → **General** → **Features** → ✅ **Wikis** (optional)
+- The `README.md` in root of `username/username` repo auto-renders on profile
 
-### Customization Guide
+### 3. Customize This Template
+| Placeholder | Replace With |
+|-------------|--------------|
+| `FoxyClauss` | Your GitHub username |
+| Project links | Your actual repo URLs |
+| Social links | Your LinkedIn, Telegram, Email |
+| Skills | Your actual proficiency levels |
+| Goals | Your 2025 objectives |
 
-1. **Replace all `YOUR_USERNAME`** with your GitHub username
-2. **Update `YOUR_NAME`, `YOUR_CITY`, `YOUR_COUNTRY`** in the YAML block
-3. **Add your social links** in the "Let's Connect" section
-4. **Pin your repositories** in GitHub Settings → Profile → Customize pins
-5. **Adjust theme colors** by changing `theme=github_dark_dimmed` to:
-   - `radical`, `merko`, `gruvbox`, `tokyonight`, `onedark`, `dracula`
-6. **Enable private contributions** in GitHub Settings → Profile → Contribution settings
+### 4. Recommended GitHub Settings
+- **Profile** → ✅ Show private contributions on profile
+- **Profile** → ✅ Include private contributions in contribution graph
+- **Profile** → Customize pins → Select 6 best repos
 
-### Pro Tips
+### 5. Auto-Update Stats (Optional)
+Create `.github/workflows/update-readme.yml`:
+```yaml
+name: Update README Stats
+on:
+  schedule:
+    - cron: '0 3 * * *'  # Daily at 3 AM UTC
+  workflow_dispatch:
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update GitHub Stats
+        uses: anmol098/waka-readme-stats@master
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+```
 
-- Use **GitHub Actions** to auto-update stats daily
-- Add **custom SVG badges** for unique flair
-- Enable **GitHub Profile README** in a repo named `username/username`
-- Keep it **under 5MB** for fast loading
+### 6. Pro Tips for Java Devs
+- Add **WakaTime** for coding time stats
+- Use **Shields.io** for custom badges (Java version, Spring Boot version)
+- Pin **architectural decision records (ADRs)** in repos
+- Show **test coverage** badges (JaCoCo + Codecov/SonarCloud)
+- Link **Javadoc** / **API docs** via GitHub Pages
 
 </details>
