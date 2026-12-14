@@ -58,21 +58,6 @@ public class FoxyClauss implements Developer {
 
 ---
 
-## 🚀 Projects
-
-> ⚠️ Replace the examples below with your real repositories. Even small projects are fine, as long as they have a clear README, tests and instructions to run.
-
-| Project | Description | Stack |
-|:--------|:------------|:------|
-| **[task-manager-api](https://github.com/FoxyClauss/task-manager-api)** | REST API for a to-do app: CRUD, validation, pagination, exception handling | `Java 17` `Spring Boot` `PostgreSQL` `JUnit` |
-| **[url-shortener](https://github.com/FoxyClauss/url-shortener)** | URL shortening service with link expiration and redirect statistics | `Java 17` `Spring Boot` `Redis` `Docker` |
-| **[auth-service](https://github.com/FoxyClauss/auth-service)** | Registration and login with JWT, roles and refresh tokens | `Spring Security` `JWT` `PostgreSQL` |
-| **[telegram-bot](https://github.com/FoxyClauss/telegram-bot)** | Telegram bot with a database and scheduled notifications | `Java` `Spring Boot` `Scheduler` |
-
-**What I try to include in every project:** a clear README, unit and integration tests, Docker Compose for local setup, and meaningful commit messages.
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -82,32 +67,11 @@ public class FoxyClauss implements Developer {
 
 ---
 
-## 🎯 Goals
-
-- [x] Learn Java Core, OOP and the Collections framework
-- [x] Build first REST API with Spring Boot
-- [ ] Cover my projects with tests (target: 70%+ coverage)
-- [ ] Learn Docker and deploy a project to a server
-- [ ] Solve 100+ problems on LeetCode / Codewars
-- [ ] Make a first contribution to an open source project (start with `good first issue`)
-- [ ] Get a junior Java developer position
-
----
-
-## 📚 Learning Resources
-
-Things that help me grow: official Spring documentation, *Effective Java* (J. Bloch), *Clean Code* (R. Martin), Baeldung, JavaRush / Stepik courses, code reviews on my own pull requests.
-
----
-
 ## 🤝 Let's Connect
 
 <div align="center">
   <a href="https://t.me/foxyclauss">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-  <a href="mailto:medvidarsen25@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/FoxyClauss">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
